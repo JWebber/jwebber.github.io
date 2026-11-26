@@ -1,9 +1,17 @@
 main:
+  - title: "Segregated ice growth by cryosuction in three-dimensional soft porous media"
+    doi: doi.org/10.1093/imamat/hxag024
+    authors: <strong>Webber, J. J.</strong>
+    pdf: https://academic.oup.com/imamat/advance-article/doi/10.1093/imamat/hxag024/9122838
+    journal: IMA Journal of Applied Mathematics (2026) accepted manuscript
+    image: ./assets/img/papers/jjw_2026.png
+    notes: When soft porous media are exposed to temperatures below zero, they are subject to damage as ice crystals grow and deform the material left behind. Capillarity on the pore scale lowers the freezing temperature inside the pore spaces, and forces segregated ice to grow outside of the porous scaffold, at least at all but exceptionally-cold temperatures below the ice-entry temperature. This 'cryosuction' process allows ice to form in crystals much larger than those that would result from simple freezing expansion of water in the pores...
+
   - title: "A theoretical model for the transport of solute through hydrogels containing oil droplets"
     doi: doi.org/10.1039/D6SM00786D
     authors: <strong>Webber, J. J.</strong>, Bon, S.A.F. and Montenegro-Johnson, T.D.
-    pdf: https://pubs.rsc.org/sm/article/doi/10.1039/D6SM00786D/1372734/A-theoretical-model-for-the-transport-of-solute
-    journal: Soft Matter (2026) accepted manuscript
+    pdf: https://pubs.rsc.org/sm/article-pdf/22/45/7561/14966215/d6sm00786d.pdf
+    journal: Soft Matter (2026) <strong>22:</strong>7561-7570
     image: ./assets/img/papers/jjw_safb_tdmj_2026.png
     notes: Hydrogels are often used as reservoirs for chemicals such as drugs or soil treatments, but they can release their payload much too quickly as they dry out or as solute simply diffuses through the water in the gel. It is known that doping gels with oil droplets, creating a material known as an 'emulgel', can trap solute and slow this release, but quantifying this effect is challenging. In this paper, we introduce a new approach to deduce the effective transport properties of an inhomogeneous porous medium...
 
